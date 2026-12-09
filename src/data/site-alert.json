@@ -5,11 +5,10 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Lake, FL",
-    "Volusia, FL"
+    "Brevard, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6c43148eadfba9790c1d13675b5911e55b87301.001.1",
-  "updatedAt": "2026-12-09T01:20:00.000Z",
-  "expiresAt": "2026-12-09T17:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b6699068b6fed68fe8f2fcb75f9df669bf42ef0a.001.1",
+  "updatedAt": "2026-12-09T14:27:00.000Z",
+  "expiresAt": "2026-12-10T04:00:00.000Z"
 }
