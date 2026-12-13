@@ -9,7 +9,7 @@
     "Volusia, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0275e137bef1d41019b65a9db553ac23c62d63e6.001.1",
-  "updatedAt": "2026-12-12T02:12:00.000Z",
-  "expiresAt": "2026-12-12T17:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52d961600887e5254421454f4fb8c441a17d5342.001.1",
+  "updatedAt": "2026-12-13T01:55:00.000Z",
+  "expiresAt": "2026-12-13T17:15:00.000Z"
 }
