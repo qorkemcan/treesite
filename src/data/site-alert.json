@@ -5,10 +5,10 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Broward, FL"
+    "DeSoto, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.258ae2da815f242e6c1b02727763d88c1a6f397e.001.1",
-  "updatedAt": "2026-12-17T18:30:00.000Z",
-  "expiresAt": "2026-12-17T20:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a081c73eeaf9ca0f70942148f06d08a4633907a.002.1",
+  "updatedAt": "2026-12-17T16:18:00.000Z",
+  "expiresAt": "2026-12-18T05:00:00.000Z"
 }
