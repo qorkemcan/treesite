@@ -5,11 +5,10 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Baker, FL",
-    "Nassau, FL"
+    "Citrus, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aff1e24f26dd28bf3a064b651b505ca3581c92b3.001.1",
-  "updatedAt": "2026-12-16T16:59:00.000Z",
-  "expiresAt": "2026-12-17T17:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18223a7bca8a7723b5a971c127f73fe801dd6a1c.001.1",
+  "updatedAt": "2026-12-16T21:02:00.000Z",
+  "expiresAt": "2026-12-17T16:30:00.000Z"
 }
