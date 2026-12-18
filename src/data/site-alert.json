@@ -5,11 +5,11 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Lake, FL",
-    "Volusia, FL"
+    "Dixie, FL",
+    "Taylor, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f3c06b2874619fdb411416a436bd921f954416a.001.1",
-  "updatedAt": "2026-12-18T02:25:00.000Z",
-  "expiresAt": "2026-12-18T17:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9af9fe13616f9e8a5d4642c5082d626fa1583b49.001.1",
+  "updatedAt": "2026-12-18T15:58:00.000Z",
+  "expiresAt": "2026-12-19T07:00:00.000Z"
 }
