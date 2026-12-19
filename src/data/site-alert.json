@@ -9,7 +9,7 @@
     "Taylor, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9af9fe13616f9e8a5d4642c5082d626fa1583b49.001.1",
-  "updatedAt": "2026-12-18T15:58:00.000Z",
-  "expiresAt": "2026-12-19T07:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94faf7999206cd2beff9f43683a024bc214166a7.001.1",
+  "updatedAt": "2026-12-19T01:54:00.000Z",
+  "expiresAt": "2026-12-19T16:00:00.000Z"
 }
