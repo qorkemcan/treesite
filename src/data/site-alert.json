@@ -8,7 +8,7 @@
     "Seminole, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1de38b7b1a0ec6a29c83b35371f5f0745a2185ca.001.1",
-  "updatedAt": "2026-12-19T15:20:00.000Z",
-  "expiresAt": "2026-12-20T04:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.486d872544f6e776bbe897036a6c85e3c8e2cd81.001.1",
+  "updatedAt": "2026-12-20T00:58:00.000Z",
+  "expiresAt": "2026-12-20T17:00:00.000Z"
 }
