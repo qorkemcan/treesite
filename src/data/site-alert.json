@@ -5,11 +5,11 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Lake, FL",
-    "Volusia, FL"
+    "Gadsden, FL",
+    "Leon, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d44fe33de37fe73845e6f812af988e96c2d76d7.001.1",
-  "updatedAt": "2026-12-24T16:46:00.000Z",
-  "expiresAt": "2026-12-25T05:15:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b5c1231b887f496bd84d9267cea0891de08e839.001.1",
+  "updatedAt": "2026-12-24T21:18:00.000Z",
+  "expiresAt": "2026-12-25T09:30:00.000Z"
 }
