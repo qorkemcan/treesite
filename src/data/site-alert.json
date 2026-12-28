@@ -5,11 +5,10 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Alachua, FL",
-    "Union, FL"
+    "Brevard, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d39831d28433fdff2cc2e93fb6bb214455c24d1f.001.1",
-  "updatedAt": "2026-12-27T19:00:00.000Z",
-  "expiresAt": "2026-12-28T19:00:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01a1a7653d977ae5f3be2d0004512e58640fddd6.001.1",
+  "updatedAt": "2026-12-28T02:47:00.000Z",
+  "expiresAt": "2026-12-28T17:00:00.000Z"
 }
