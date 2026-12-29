@@ -5,10 +5,12 @@
   "title": "Saturated Soil Tree Risk Notice",
   "message": "Flooding and saturated soil can reduce root stability. Watch for new leaning, soil lifting, or cracks around large trees after heavy rain.",
   "areas": [
-    "Calhoun, FL"
+    "Hamilton, FL",
+    "Madison, FL",
+    "Suwannee, FL"
   ],
   "source": "NWS API",
-  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0af55584fb361db1bb1f1ac979b0d1f5e3fc24fb.001.1",
-  "updatedAt": "2026-12-29T05:37:00.000Z",
-  "expiresAt": "2026-12-30T01:45:00.000Z"
+  "sourceAlertId": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a470ddf0225059d0e59e7ba8e501a8d60f938d4f.001.1",
+  "updatedAt": "2026-12-29T15:55:00.000Z",
+  "expiresAt": "2026-12-30T04:00:00.000Z"
 }
